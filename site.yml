@@ -1,0 +1,8 @@
+- name: Setup Web Server via Pull
+  hosts: localhost  # Crucial for ansible-pull
+  connection: local
+  become: yes
+  roles:
+    - role: nginx-server
+      vars:
+        webserver_type: nginx
