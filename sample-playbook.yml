@@ -1,9 +1,0 @@
----
-  - name: Set web servers
-    hosts: localhost 
-    become: yes
-    roles:
-      - role: nginx-server
-        vars:
-         webserver_type: nginx
-
