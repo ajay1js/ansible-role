@@ -1,0 +1,6 @@
+---
+  - name: Restart Webserver
+    service:
+      name: "{{ webserver_type }}"
+      state: restarted
+

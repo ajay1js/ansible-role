@@ -1,0 +1,4 @@
+---
+  webserver_type: nginx
+  webserver_port: 80
+  webserver_admin_email: admin@example.com
